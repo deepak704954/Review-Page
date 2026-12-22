@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome Home — Let's Vacation | Share Your Travel Review</title>
+  <meta name="description" content="Thank you for traveling with Let's Vacation! Share your journey highlights and leave us a quick Google review." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="lv-header">
+    <div class="lv-container lv-header-inner">
+      <a href="https://www.letsvacation.in/" target="_blank" rel="noopener noreferrer" class="lv-brand" aria-label="Let's Vacation Home">
+        <img src="assets/lets-vacation-logo.webp" alt="Let's Vacation — Collect Moments" class="lv-logo" />
+        <div class="lv-brand-text">
+          <span class="lv-brand-name" id="agencyNameDisplay">Let's Vacation</span>
+          <span class="lv-brand-sub">Collect Moments &bull; Est. 2015</span>
+        </div>
+      </a>
+
+      <div class="lv-header-right">
+        <div class="lv-status-pill">
+          <span class="lv-pulse-dot" aria-hidden="true"></span>
+          <span>Journey Complete</span>
+        </div>
+        <a href="https://www.letsvacation.in/" target="_blank" rel="noopener noreferrer" class="lv-nav-link print-hide">
+          Explore Packages &rarr;
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="lv-container lv-main">
+    <!-- Hero -->
+    <section class="lv-hero" aria-labelledby="heroTitle">
+      <div class="lv-ticket-strip">
+        <span id="tripBadge">Post-Trip Keepsake</span>
+        <span class="lv-route" aria-hidden="true">
+          <span class="lv-dot"></span>
+          <span class="lv-dash"></span>
+          <svg class="lv-plane" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+          </svg>
+          <span class="lv-dash"></span>
+          <span class="lv-dot"></span>
+        </span>
+        <span>60-Sec Google Review</span>
+      </div>
+
+      <h1 id="heroTitle" class="lv-hero-title">
+        Welcome home<span id="guestNameWrap"></span>.<br />
+        <span class="lv-gold-text">How was your vacation?</span>
+      </h1>
+      <p class="lv-hero-subtitle" id="heroSubtitle">
+        Thank you for choosing Let's Vacation for your journey. Your honest feedback helps fellow travelers collect unforgettable moments — and takes under a minute.
+      </p>
+    </section>
+
+    <!-- Two-Column Workspace -->
+    <div class="lv-grid">
+      <!-- Left: Interactive Review Composer -->
+      <section class="lv-card lv-builder-card" aria-labelledby="builderHeading">
+        <div class="lv-card-head">
+          <span class="lv-step-pill">Step 1 of 2</span>
+          <h2 id="builderHeading">Rate Your Experience</h2>
+          <p class="lv-muted">Tap a star rating below to get started.</p>
+        </div>
+
+        <div class="lv-rating-box">
+          <div class="lv-stars" role="radiogroup" aria-label="Trip rating from 1 to 5 stars">
+            <button type="button" class="lv-star-btn" data-rating="1" aria-label="1 star">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+            <button type="button" class="lv-star-btn" data-rating="2" aria-label="2 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+            <button type="button" class="lv-star-btn" data-rating="3" aria-label="3 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+            <button type="button" class="lv-star-btn" data-rating="4" aria-label="4 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+            <button type="button" class="lv-star-btn" data-rating="5" aria-label="5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+          </div>
+          <p class="lv-rating-caption" id="ratingCaption">Select a rating</p>
+        </div>
+
+        <!-- Low-Rating Direct Concierge Panel -->
+        <div class="lv-concierge-panel hidden" id="conciergePanel">
+          <div class="lv-concierge-notice">
+            <h3>We'd love to make this right</h3>
+            <p>
+              We're sorry your holiday wasn't a 5-star experience. Send a note directly to our operations team at <strong>ops@letsvacation.in</strong> / WhatsApp, or still feel free to review publicly on Google anytime.
+            </p>
+          </div>
+          <label class="lv-field-label" for="privateFeedbackInput">Direct message to Let's Vacation Care</label>
+          <textarea id="privateFeedbackInput" rows="3" placeholder="Tell us what could have been better so our team can follow up personally..."></textarea>
+          <div class="lv-concierge-actions">
+            <button type="button" class="lv-btn" id="sendPrivateBtn">Send via WhatsApp / Email</button>
+            <a class="lv-btn-outline" href="https://g.page/r/CY1YH3nW2A6PEAI/review" target="_blank" rel="noopener noreferrer">
+              Still Review on Google
+            </a>
+          </div>
+          <p class="lv-form-status hidden" id="privateFeedbackStatus"></p>
+        </div>
+
+        <!-- Highlight Picker & Smart Review Draft -->
+        <div class="lv-composer-panel" id="composerPanel">
+          <div class="lv-divider"></div>
+          <div class="lv-card-head compact">
+            <span class="lv-step-pill">Step 2 of 2</span>
+            <h3>What made your trip shine?</h3>
+            <p class="lv-muted">Tap highlights to auto-build a ready-to-paste Google review.</p>
+          </div>
+
+          <div class="lv-chips" id="highlightChips" role="group" aria-label="Trip highlights">
+            <button type="button" class="lv-chip" data-phrase="seamless transfers and cab pickups">Seamless Transfers</button>
+            <button type="button" class="lv-chip" data-phrase="handpicked hotels and comfortable stays">Handpicked Hotels</button>
+            <button type="button" class="lv-chip" data-phrase="smooth flight and visa coordination">Flight &amp; Visa Help</button>
+            <button type="button" class="lv-chip" data-phrase="a well-paced, stress-free itinerary">Stress-Free Itinerary</button>
+            <button type="button" class="lv-chip" data-phrase="responsive WhatsApp support throughout the trip">24/7 WhatsApp Support</button>
+            <button type="button" class="lv-chip" data-phrase="memorable sightseeing and local experiences">Great Sightseeing</button>
+            <button type="button" class="lv-chip" data-phrase="friendly and knowledgeable local guides">Helpful Local Guides</button>
+            <button type="button" class="lv-chip" data-phrase="transparent pricing and great value">Great Value</button>
+          </div>
+
+          <div class="lv-input-row">
+            <div class="lv-input-group">
+              <label class="lv-field-label" for="favMomentInput">Favorite destination or moment (optional)</label>
+              <input type="text" id="favMomentInput" placeholder="e.g., Dal Lake shikara ride / Dubai desert safari" />
+            </div>
+            <div class="lv-input-group">
+              <label class="lv-field-label" for="coordinatorInput">Travel advisor name (optional)</label>
+              <input type="text" id="coordinatorInput" placeholder="e.g., Trip coordinator name" />
+            </div>
+          </div>
+
+          <div class="lv-draft-wrap">
+            <div class="lv-draft-head">
+              <label class="lv-field-label" for="reviewDraft">Your customizable review draft</label>
+              <button type="button" class="lv-text-btn" id="regenerateBtn" title="Shuffle phrasing">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                  <path d="M3 3v5h5" />
+                  <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                  <path d="M16 16h5v5" />
+                </svg>
+                Refresh phrasing
+              </button>
+            </div>
+            <textarea id="reviewDraft" rows="4"></textarea>
+          </div>
+
+          <div class="lv-cta-stack">
+            <button type="button" class="lv-btn lv-btn-lg lv-btn-full" id="copyAndGoBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span>Copy Review &amp; Open Google</span>
+            </button>
+            <button type="button" class="lv-btn-secondary lv-btn-full" id="copyOnlyBtn">
+              Copy Review Text Only
+            </button>
+          </div>
+          <p class="lv-helper-note">
+            Tip: Once Google opens, just paste your review (<strong>Ctrl+V</strong> or long-press &rarr; Paste), pick stars, and hit <strong>Post</strong>.
+          </p>
+        </div>
+      </section>
+
+      <!-- Right: Verified Google QR Card -->
+      <aside class="lv-card lv-qr-card" aria-labelledby="qrHeading">
+        <div class="lv-qr-top">
+          <div class="lv-google-pill">
+            <svg class="lv-g-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+            <span>Let's Vacation on Google</span>
+          </div>
+          <h2 id="qrHeading">Scan or Tap to Review</h2>
+          <p class="lv-muted">
+            On desktop or at our Ghaziabad office? Scan this official QR code with your phone camera.
+          </p>
+        </div>
+
+        <div class="lv-qr-wrap">
+          <div class="lv-qr-frame">
+            <img
+              src="assets/google-review-qr.jpg"
+              alt="Scan this QR code to open Let's Vacation Google Review page"
+              class="lv-qr-img"
+            />
+            <span class="lv-qr-caption">Scan to Review Let's Vacation</span>
+          </div>
+        </div>
+
+        <div class="lv-perforation" aria-hidden="true">
+          <span class="lv-notch lv-notch-left"></span>
+          <span class="lv-dash-line"></span>
+          <span class="lv-notch lv-notch-right"></span>
+        </div>
+
+        <div class="lv-qr-bottom">
+          <a
+            href="https://g.page/r/CY1YH3nW2A6PEAI/review"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="lv-btn lv-btn-full"
+            id="directGoogleLink"
+          >
+            <span>Open Google Review Page</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+
+          <button type="button" class="lv-btn-outline lv-btn-full print-hide" id="printCardBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            <span>Print / Save QR Thank-You Card</span>
+          </button>
+
+          <div class="lv-perk-box">
+            <span class="lv-perk-star" aria-hidden="true">&#10022;</span>
+            <div>
+              <strong>Ready for Your Next Escape?</strong>
+              <p id="perkText">
+                Mention your review when booking Kashmir, Kerala, Goa, Bali, Dubai, Maldives or Europe for priority custom planning.
+              </p>
+            </div>
+          </div>
+
+          <a href="https://wa.me/917838997524" target="_blank" rel="noopener noreferrer" class="lv-wa-link print-hide">
+            Chat on WhatsApp (+91 78389 97524) &rarr;
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Why Reviews Matter -->
+    <section class="lv-why-strip print-hide" aria-label="How your review helps">
+      <div class="lv-why-item">
+        <span class="lv-why-num">01</span>
+        <div>
+          <h3>Guides Fellow Travelers</h3>
+          <p>Helps families and couples choose trusted domestic &amp; international holiday itineraries.</p>
+        </div>
+      </div>
+      <div class="lv-why-item">
+        <span class="lv-why-num">02</span>
+        <div>
+          <h3>Celebrates Your Team</h3>
+          <p>Our trip planners, drivers, and local partners love reading your travel highlights.</p>
+        </div>
+      </div>
+      <div class="lv-why-item">
+        <span class="lv-why-num">03</span>
+        <div>
+          <h3>Keeps Raising the Bar</h3>
+          <p>Every review helps Let's Vacation deliver smoother flights, stays, visas, and sightseeing.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lv-footer print-hide">
+    <div class="lv-container lv-footer-inner">
+      <div class="lv-footer-info">
+        <p>
+          <strong><span id="footerAgencyName">Let's Vacation</span></strong> &bull; SF-17, Karyan Street Walk, Wave City, Ghaziabad, UP 201010
+        </p>
+        <p class="lv-footer-links">
+          <a href="tel:+917838997524">+91 78389 97524</a> &bull;
+          <a href="tel:+919319936558">+91 93199 36558</a> &bull;
+          <a href="mailto:info@letsvacation.in">info@letsvacation.in</a> &bull;
+          <a href="https://www.letsvacation.in/" target="_blank" rel="noopener noreferrer">letsvacation.in</a>
+        </p>
+      </div>
+      <button type="button" class="lv-staff-btn" id="openBuilderModalBtn">
+        Staff: Create Guest Review Link
+      </button>
+    </div>
+  </footer>
+
+  <!-- Staff Personalized Link Generator Modal -->
+  <div class="lv-modal-backdrop hidden print-hide" id="staffModal" role="dialog" aria-modal="true" aria-labelledby="staffModalTitle">
+    <div class="lv-modal-card">
+      <div class="lv-modal-head">
+        <div>
+          <span class="lv-step-pill">Let's Vacation Staff Tool</span>
+          <h2 id="staffModalTitle">Create Personalized Guest Link</h2>
+        </div>
+        <button type="button" class="lv-icon-close" id="closeStaffModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="lv-muted">
+        Generate a personalized post-trip WhatsApp invite for each returning guest. Everything encodes cleanly in the URL.
+      </p>
+
+      <div class="lv-modal-form">
+        <div class="lv-input-group">
+          <label class="lv-field-label" for="cfgAgency">Brand Name</label>
+          <input type="text" id="cfgAgency" placeholder="Let's Vacation" />
+        </div>
+        <div class="lv-input-row">
+          <div class="lv-input-group">
+            <label class="lv-field-label" for="cfgGuest">Guest First Name</label>
+            <input type="text" id="cfgGuest" placeholder="e.g., Rahul" />
+          </div>
+          <div class="lv-input-group">
+            <label class="lv-field-label" for="cfgTrip">Trip / Destination</label>
+            <input type="text" id="cfgTrip" placeholder="e.g., Kashmir Family Trip" />
+          </div>
+        </div>
+        <div class="lv-input-group">
+          <label class="lv-field-label" for="cfgPerk">Returning Guest Note</label>
+          <input type="text" id="cfgPerk" />
+        </div>
+
+        <div class="lv-generated-box">
+          <label class="lv-field-label" for="generatedUrl">Personalized Page Link</label>
+          <div class="lv-copy-line">
+            <input type="text" id="generatedUrl" readonly />
+            <button type="button" class="lv-btn-secondary" id="copyUrlBtn">Copy Link</button>
+          </div>
+        </div>
+
+        <div class="lv-generated-box">
+          <label class="lv-field-label" for="whatsappMsg">Ready-to-Send WhatsApp Message</label>
+          <textarea id="whatsappMsg" rows="4" readonly></textarea>
+          <div class="lv-modal-actions">
+            <button type="button" class="lv-btn" id="copyWaBtn">Copy Message</button>
+            <a class="lv-btn-outline" id="openWaBtn" href="#" target="_blank" rel="noopener noreferrer">Open in WhatsApp</a>
+            <button type="button" class="lv-btn-secondary" id="applyPreviewBtn">Preview Here</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lv-toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
